@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Job Apply Bot",
+  "version": "1.0",
+  "description": "Auto search and apply jobs",
+  "permissions": ["tabs", "scripting", "activeTab"],
+  "host_permissions": ["https://www.linkedin.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
